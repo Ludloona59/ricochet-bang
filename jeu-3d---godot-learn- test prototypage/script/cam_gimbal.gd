@@ -42,11 +42,16 @@ func _process(delta):
 		##Vector3() = position. z * delta
 		
 	if Input.is_action_pressed("left_click_hold"):
-		position.z -= 1.0 * delta 
-		position.z -= 1.0 * delta
+		$Camera3D.set_size(5)
+		print($Camera3D.size)
+		
 	if Input.is_action_pressed("left_click_hold"):
-		position.z += 1.0 * delta 
-		position.z += 1.0 * delta
+		$Camera3D.set_size(2)
+		print($Camera3D.size)
+		
+	else :
+		print($Camera3D.size)
+		pass
 		
 #func _input(event):
 	

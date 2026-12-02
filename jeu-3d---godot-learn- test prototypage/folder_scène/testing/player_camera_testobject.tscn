@@ -28,5 +28,5 @@ script = ExtResource("2_a0xpp")
 
 [node name="Camera3D" type="Camera3D" parent="player/cam_gimbal" unique_id=331670788]
 transform = Transform3D(0.81226176, 0.33194175, -0.47963062, 0, 0.82228065, 0.56908226, 0.5832931, -0.46224377, 0.6679071, -13.4067955, 14.171913, 17.149246)
-keep_aspect = 0
-fov = 90.0
+projection = 1
+size = 64.964
