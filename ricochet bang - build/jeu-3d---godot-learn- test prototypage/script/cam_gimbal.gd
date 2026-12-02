@@ -28,11 +28,11 @@ func _process(delta):
 		##ça sa permet de faire monter descendre la cam
 		##et éviter qu'elle rotate comme elle faisait de base
 	if Input.is_action_pressed("camera_up"):
-		position.y += 5.0 * delta
-		position.y += 5.0 * delta
+		position.y += 10.0 * delta
+		position.y += 10.0 * delta
 	if Input.is_action_pressed("camera_down"):
-		position.y -= 5.0 * delta
-		position.y -= 5.0 * delta
+		position.y -= 10.0 * delta
+		position.y -= 10.0 * delta
 		
 
 		
@@ -40,18 +40,18 @@ func _process(delta):
 		##ça c un test pour qu'on puisse zoom/dezoom
 	##if Input.is_action_pressed("left_click_hold"):
 		##Vector3() = position. z * delta
-		
 	if Input.is_action_pressed("left_click_hold"):
-		$Camera3D.size +=5
-		print($Camera3D.size)
+		$Camera3D.size +=2
+		#print($Camera3D.size)
 		
 	if Input.is_action_pressed("right_click_hold"):
-		$Camera3D.size -=5
-		print($Camera3D.size)
-		
-	else :
-		print($Camera3D.size)
-		pass
+		$Camera3D.size -=2
+		#print($Camera3D.size)
+		##ça sa permet de zoom/dezoom, et le else
+		##c pour quand personne touche à rien
+	#else :
+		#print($Camera3D.size)
+		#pass
 		
 #func _input(event):
 	
