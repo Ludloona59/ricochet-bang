@@ -101,7 +101,7 @@ visible = false
 script = ExtResource("7_yombn")
 
 [node name="Camera3D" type="Camera3D" parent="cam_gimbal" unique_id=2065956375]
-transform = Transform3D(0.81226176, 0.33194172, -0.47963062, 0, 0.82228065, 0.56908226, 0.5832931, -0.4622438, 0.6679071, -12.7589655, 16.681799, 17.782131)
+transform = Transform3D(0.81226176, 0.33194175, -0.47963062, 0, 0.82228065, 0.56908226, 0.5832931, -0.46224377, 0.6679071, -12.852375, 16.681799, 17.782131)
 projection = 1
 current = true
 size = 25.0

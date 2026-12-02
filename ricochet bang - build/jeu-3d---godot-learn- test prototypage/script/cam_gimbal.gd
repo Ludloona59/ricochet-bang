@@ -40,15 +40,17 @@ func _process(delta):
 		##ça c un test pour qu'on puisse zoom/dezoom
 	##if Input.is_action_pressed("left_click_hold"):
 		##Vector3() = position. z * delta
-	if Input.is_action_pressed("left_click_hold"):
-		$Camera3D.size +=2
+	if Input.is_action_pressed("right_click_hold"):
+		$Camera3D.size +=1
 		#print($Camera3D.size)
 		
-	if Input.is_action_pressed("right_click_hold"):
-		$Camera3D.size -=2
+	if Input.is_action_pressed("left_click_hold"):
+		$Camera3D.size -=1
 		#print($Camera3D.size)
 		##ça sa permet de zoom/dezoom, et le else
 		##c pour quand personne touche à rien
+		
+		
 	#else :
 		#print($Camera3D.size)
 		#pass
