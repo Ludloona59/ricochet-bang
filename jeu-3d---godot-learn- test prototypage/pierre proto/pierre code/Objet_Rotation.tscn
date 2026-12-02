@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://c82lko2s7r0oj"]
+
+[ext_resource type="PackedScene" uid="uid://cl635axw3gmdk" path="res://pierre proto/pierre code/Lampadaire.glb" id="1_3w2o0"]
+[ext_resource type="Script" uid="uid://dqjjo4afk4w0l" path="res://pierre proto/pierre code/Script/Objet_Rotation.tscn.gd" id="2_3w2o0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_64rqg"]
+size = Vector3(0.108, 0.97915626, 0.108)
+
+[node name="sceneLampadaire" unique_id=417373086 instance=ExtResource("1_3w2o0")]
+
+[node name="Area3D" type="Area3D" parent="lightpost_round_" parent_id_path=PackedInt32Array(2076174288) index="0" unique_id=736975778]
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+script = ExtResource("2_3w2o0")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="lightpost_round_/Area3D" index="0" unique_id=228401215]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4888457, 0)
+shape = SubResource("BoxShape3D_64rqg")
+
+[node name="Camera3D" type="Camera3D" parent="." index="1" unique_id=1773245439]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.913485, 7.6513705)
