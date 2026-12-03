@@ -2,9 +2,15 @@
 
 [ext_resource type="PackedScene" uid="uid://cl635axw3gmdk" path="res://pierre proto/pierre code/Lampadaire.glb" id="1_3w2o0"]
 [ext_resource type="Script" uid="uid://dqjjo4afk4w0l" path="res://pierre proto/pierre code/Script/Objet_Rotation.tscn.gd" id="2_3w2o0"]
+[ext_resource type="ArrayMesh" uid="uid://bmqcdggiltxq0" path="res://pierre proto/pierre code/new_array_mesh.tres" id="3_6euqw"]
+[ext_resource type="Shader" uid="uid://b3tfl2tl3q75e" path="res://pierre proto/pierre code/Objet_Rotation.tres" id="3_d3v8q"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_64rqg"]
 size = Vector3(0.108, 0.97915626, 0.108)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_muaw6"]
+render_priority = 0
+shader = ExtResource("3_d3v8q")
 
 [node name="sceneLampadaire" unique_id=417373086 instance=ExtResource("1_3w2o0")]
 
@@ -15,6 +21,12 @@ script = ExtResource("2_3w2o0")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="lightpost_round_/Area3D" index="0" unique_id=228401215]
 transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4888457, 0)
 shape = SubResource("BoxShape3D_64rqg")
+
+[node name="Outline" type="MeshInstance3D" parent="lightpost_round_" parent_id_path=PackedInt32Array(2076174288) index="1" unique_id=1803580360]
+transform = Transform3D(1.0000002, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+visible = false
+material_override = SubResource("ShaderMaterial_muaw6")
+mesh = ExtResource("3_6euqw")
 
 [node name="Camera3D" type="Camera3D" parent="." index="1" unique_id=1773245439]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.913485, 7.6513705)
