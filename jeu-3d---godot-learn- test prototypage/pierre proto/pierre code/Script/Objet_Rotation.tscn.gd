@@ -2,7 +2,7 @@ extends Area3D
 
 var en_rotation = false
 var rotation_cible = 0.0
-var vitesse_rotation = 5.0
+var vitesse_rotation = 10*.0
 
 func _ready() -> void:
 	rotation_cible = $"..".rotation.y
