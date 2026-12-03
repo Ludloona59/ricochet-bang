@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://cu38oojudv5wr"]
+
+[ext_resource type="Script" uid="uid://bbqbp3vixu2o0" path="res://menu/level_select.gd" id="1_am8ev"]
+[ext_resource type="Texture2D" uid="uid://cxxuvfrx7e85l" path="res://menu/RB-Art/RB-Background.jpg" id="2_vl7ac"]
+[ext_resource type="Texture2D" uid="uid://coilnw1ikjbcq" path="res://menu/RB-Art/Level2Select.png" id="3_n23j7"]
+[ext_resource type="Texture2D" uid="uid://bxveg8nwhn1p0" path="res://menu/RB-Art/Level3Select.png" id="4_cmd88"]
+[ext_resource type="Texture2D" uid="uid://bpjn3iwt2qk66" path="res://menu/RB-Art/Level4Select.png" id="5_pnkxb"]
+[ext_resource type="Texture2D" uid="uid://d2wvbkj83p03o" path="res://menu/RB-Art/Level5Select.png" id="6_yl2ga"]
+[ext_resource type="Texture2D" uid="uid://5n4bx3xjpirf" path="res://menu/RB-Art/Level1Select.png" id="7_hvp03"]
+[ext_resource type="Texture2D" uid="uid://p1ws8y13334c" path="res://assets pas important/Capture d'écran 2026-10-29 132350.png" id="8_vl7ac"]
+
+[node name="LevelSelect" type="Node2D" unique_id=921457022]
+script = ExtResource("1_am8ev")
+
+[node name="RbBackground" type="Sprite2D" parent="." unique_id=1137745717]
+position = Vector2(576, 324.00003)
+scale = Vector2(1.2012513, 1.2089553)
+texture = ExtResource("2_vl7ac")
+
+[node name="Level2Select" type="TextureButton" parent="." unique_id=685560126]
+offset_left = 248.00003
+offset_top = 104.000015
+offset_right = 1041.0
+offset_bottom = 1232.0
+scale = Vector2(0.26355612, 0.26355612)
+texture_normal = ExtResource("3_n23j7")
+
+[node name="Level3Select" type="Sprite2D" parent="." unique_id=717222967]
+position = Vector2(584.00006, 248)
+scale = Vector2(0.25788146, 0.25788146)
+texture = ExtResource("4_cmd88")
+
+[node name="Level4Select" type="Sprite2D" parent="." unique_id=191553722]
+position = Vector2(808, 248)
+scale = Vector2(0.2600883, 0.26008826)
+texture = ExtResource("5_pnkxb")
+
+[node name="Level5Select" type="Sprite2D" parent="." unique_id=165829560]
+position = Vector2(1032, 248)
+scale = Vector2(0.25362548, 0.25362545)
+texture = ExtResource("6_yl2ga")
+
+[node name="Level1Select" type="TextureButton" parent="." unique_id=1366553062]
+offset_left = 16.0
+offset_top = 104.0
+offset_right = 224.0
+offset_bottom = 399.86884
+texture_normal = ExtResource("7_hvp03")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="RetourMainMenu" type="Button" parent="." unique_id=219150296]
+offset_left = 24.0
+offset_top = 16.0
+offset_right = 152.0
+offset_bottom = 48.0
+text = "retour"
+
+[node name="CaptureD\'écran20261029132350" type="Sprite2D" parent="." unique_id=708483695]
+position = Vector2(352, 192)
+scale = Vector2(0.14048156, 0.14048153)
+texture = ExtResource("8_vl7ac")
+
+[connection signal="pressed" from="Level2Select" to="." method="_on_level_2_select_pressed"]
+[connection signal="pressed" from="Level1Select" to="." method="_on_texture_button_pressed"]
+[connection signal="pressed" from="RetourMainMenu" to="." method="_on_retour_main_menu_pressed"]

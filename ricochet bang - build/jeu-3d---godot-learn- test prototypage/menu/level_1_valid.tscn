@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://dtmcr8rsnm6aw"]
+
+[ext_resource type="Texture2D" uid="uid://cxxuvfrx7e85l" path="res://RB-Art/RB-Background.jpg" id="1_cqf2d"]
+[ext_resource type="Script" uid="uid://dnf86glhx11ul" path="res://level_1_valid.gd" id="1_fdvp3"]
+[ext_resource type="Texture2D" uid="uid://bf47b3tckhoyn" path="res://RB-Art/Level1Valid.png" id="2_hxsg6"]
+[ext_resource type="Texture2D" uid="uid://dg2rwsydfx0bb" path="res://RB-Art/Start picto.png" id="4_or32i"]
+[ext_resource type="Texture2D" uid="uid://cnmgsua8m4ptc" path="res://RB-Art/Back picto.png" id="5_4s4ns"]
+
+[node name="Level1Valid" type="Node2D" unique_id=616198162]
+script = ExtResource("1_fdvp3")
+
+[node name="RbBackground" type="Sprite2D" parent="." unique_id=278717837]
+position = Vector2(576, 324.00003)
+scale = Vector2(1.2012513, 1.2089553)
+texture = ExtResource("1_cqf2d")
+
+[node name="Level1Valid" type="Sprite2D" parent="." unique_id=842674416]
+position = Vector2(576, 320)
+scale = Vector2(0.521164, 0.521164)
+texture = ExtResource("2_hxsg6")
+
+[node name="StartLvlButton" type="TextureButton" parent="." unique_id=687346733]
+offset_left = 888.0
+offset_top = 480.0
+offset_right = 1059.3667
+offset_bottom = 528.0
+texture_normal = ExtResource("4_or32i")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="BacktoSelectButton" type="TextureButton" parent="." unique_id=1646839858]
+offset_left = 880.0
+offset_top = 536.0
+offset_right = 1051.3665
+offset_bottom = 584.0
+texture_normal = ExtResource("5_4s4ns")
+ignore_texture_size = true
+stretch_mode = 0
+
+[connection signal="pressed" from="StartLvlButton" to="." method="_on_start_lvl_button_pressed"]
+[connection signal="pressed" from="BacktoSelectButton" to="." method="_on_backto_select_button_pressed"]

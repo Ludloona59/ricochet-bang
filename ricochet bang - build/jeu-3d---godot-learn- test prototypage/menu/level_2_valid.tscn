@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://do46omm1nw8yw"]
+
+[ext_resource type="Texture2D" uid="uid://cxxuvfrx7e85l" path="res://menu/RB-Art/RB-Background.jpg" id="1_rrt68"]
+[ext_resource type="Script" uid="uid://wkcbhpjr8u3d" path="res://menu/level_2_valid.gd" id="1_uhhmn"]
+[ext_resource type="Texture2D" uid="uid://bf47b3tckhoyn" path="res://menu/RB-Art/Level1Valid.png" id="2_uhhmn"]
+[ext_resource type="Texture2D" uid="uid://dg2rwsydfx0bb" path="res://menu/RB-Art/Start picto.png" id="3_2rglr"]
+[ext_resource type="Texture2D" uid="uid://cnmgsua8m4ptc" path="res://menu/RB-Art/Back picto.png" id="4_ycfx0"]
+[ext_resource type="Texture2D" uid="uid://p1ws8y13334c" path="res://assets pas important/Capture d'écran 2026-10-29 132350.png" id="5_5mxu1"]
+
+[node name="Level2Valid" type="Node2D" unique_id=1131394364]
+script = ExtResource("1_uhhmn")
+
+[node name="RbBackground" type="Sprite2D" parent="." unique_id=1293863340]
+position = Vector2(576, 324.00003)
+scale = Vector2(1.2012513, 1.2089553)
+texture = ExtResource("1_rrt68")
+
+[node name="Level1Valid" type="Sprite2D" parent="." unique_id=1487671261]
+position = Vector2(576, 320)
+scale = Vector2(0.521164, 0.521164)
+texture = ExtResource("2_uhhmn")
+
+[node name="StartLvlButton" type="TextureButton" parent="." unique_id=182141441]
+offset_left = 888.0
+offset_top = 480.0
+offset_right = 1059.3667
+offset_bottom = 528.0
+texture_normal = ExtResource("3_2rglr")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="BacktoSelectButton" type="TextureButton" parent="." unique_id=1308912394]
+offset_left = 880.0
+offset_top = 536.0
+offset_right = 1051.3665
+offset_bottom = 584.0
+texture_normal = ExtResource("4_ycfx0")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="CaptureD\'écran20261029132350" type="Sprite2D" parent="." unique_id=2074004153]
+position = Vector2(288.00003, 227)
+scale = Vector2(0.24541284, 0.24541284)
+texture = ExtResource("5_5mxu1")
+
+[connection signal="pressed" from="StartLvlButton" to="." method="_on_start_lvl_button_pressed"]
+[connection signal="pressed" from="BacktoSelectButton" to="." method="_on_backto_select_button_pressed"]

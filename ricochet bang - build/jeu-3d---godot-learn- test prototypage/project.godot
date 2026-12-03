@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="projet godot - pfe 2026/2027 - ricochet bang"
-run/main_scene="uid://bta057cxm8nf2"
+run/main_scene="uid://vnyfmbjy0ats"
 config/features=PackedStringArray("4.7", "Forward Plus")
 boot_splash/image="uid://gn5pgp6niinm"
 config/icon="uid://35wyi5nevi2l"

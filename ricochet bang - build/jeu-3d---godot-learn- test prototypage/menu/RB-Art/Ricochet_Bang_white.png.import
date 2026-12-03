@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dl1noxj5bie6k"
-path="res://.godot/imported/Fichier 67.png-40521cb84e577cd259e0a49d08c6f9ce.ctex"
+uid="uid://b8ro6wmxnmht3"
+path="res://.godot/imported/Ricochet_Bang_white.png-bc1b2aa2ab1acd947a2b9dec6d0544ec.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://menu/Fichier 67.png"
-dest_files=["res://.godot/imported/Fichier 67.png-40521cb84e577cd259e0a49d08c6f9ce.ctex"]
+source_file="res://menu/RB-Art/Ricochet_Bang_white.png"
+dest_files=["res://.godot/imported/Ricochet_Bang_white.png-bc1b2aa2ab1acd947a2b9dec6d0544ec.ctex"]
 
 [params]
 

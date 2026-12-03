@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://vnyfmbjy0ats"]
+
+[ext_resource type="Script" uid="uid://c4i3mtvqlarsc" path="res://main_menu.gd" id="1_06t4h"]
+[ext_resource type="Texture2D" uid="uid://cxxuvfrx7e85l" path="res://RB-Art/RB-Background.jpg" id="2_fu7sn"]
+[ext_resource type="Texture2D" uid="uid://b8ro6wmxnmht3" path="res://RB-Art/Ricochet_Bang_white.png" id="3_jix8l"]
+
+[node name="main menu" type="Node2D" unique_id=200071285]
+script = ExtResource("1_06t4h")
+
+[node name="Button_manager" type="Control" parent="." unique_id=1189023202]
+layout_mode = 3
+anchors_preset = 0
+offset_top = -1.0
+offset_right = 40.0
+offset_bottom = 39.0
+
+[node name="RbBackground" type="Sprite2D" parent="Button_manager" unique_id=1121308896]
+position = Vector2(576.25, 325)
+scale = Vector2(1.20073, 1.2089553)
+texture = ExtResource("2_fu7sn")
+
+[node name="Start" type="Button" parent="Button_manager" unique_id=1864325899]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 305.0
+offset_right = 592.0
+offset_bottom = 393.0
+text = "Commencer"
+
+[node name="Option" type="Button" parent="Button_manager" unique_id=1437870867]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 513.0
+offset_right = 592.0
+offset_bottom = 601.0
+text = "Paramètre"
+
+[node name="Exit" type="Button" parent="Button_manager" unique_id=1084079352]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 409.0
+offset_right = 592.0
+offset_bottom = 497.0
+text = "Quitter"
+
+[node name="RicochetBangWhite" type="Sprite2D" parent="." unique_id=1607550956]
+position = Vector2(448, 176)
+scale = Vector2(0.6781915, 0.6781915)
+texture = ExtResource("3_jix8l")
+
+[connection signal="pressed" from="Button_manager/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="Button_manager/Option" to="." method="_on_option_pressed"]
+[connection signal="pressed" from="Button_manager/Exit" to="." method="_on_exit_pressed"]
